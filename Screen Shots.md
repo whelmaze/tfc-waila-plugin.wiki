@@ -26,3 +26,12 @@
 
 ## pottery
 ![](images/pottery.png)
+
+## crucible
+![](images/crucible.png)
+
+## animal
+![](images/animal.png)
+
+## smokerack
+![](images/smokerack.png)
